@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-sans: 'Inter', 'IBM Plex Sans Arabic', ui-sans-serif, system-ui, sans-serif;
+    --font-heading: var(--font-sans);
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --color-card: var(--card);
+    --color-card-foreground: var(--card-foreground);
+    --color-popover: var(--popover);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-secondary: var(--secondary);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-destructive: var(--destructive);
+    --color-destructive-foreground: var(--destructive-foreground);
+    --color-border: var(--border);
+    --color-input: var(--input);
+    --color-ring: var(--ring);
+    --radius-sm: calc(var(--radius) - 4px);
+    --radius-md: calc(var(--radius) - 2px);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) + 4px);
+}
+
+/* Nour palette: warm cream / deep forest, sage green accents. Solid colours only. */
+:root {
+    --radius: 0.625rem;
+    --background: #f7f5f1;
+    --foreground: #1c1a17;
+    --card: #ffffff;
+    --card-foreground: #1c1a17;
+    --popover: #ffffff;
+    --popover-foreground: #1c1a17;
+    --primary: #2a2724;
+    --primary-foreground: #f5f2ec;
+    --secondary: #e9e2d6;
+    --secondary-foreground: #4a3f2c;
+    --muted: #e9e2d6;
+    --muted-foreground: #6d655a;
+    --accent: #e9e2d6;
+    --accent-foreground: #4a3f2c;
+    --destructive: #b42318;
+    --destructive-foreground: #f5f2ec;
+    --border: #ddd4c4;
+    --input: #ddd4c4;
+    --ring: #2a2724;
+}
+.dark {
+    --background: #161412;
+    --foreground: #ece7dd;
+    --card: #1e1b18;
+    --card-foreground: #ece7dd;
+    --popover: #1e1b18;
+    --popover-foreground: #ece7dd;
+    --primary: #d9cfbc;
+    --primary-foreground: #221f1a;
+    --secondary: #2c2823;
+    --secondary-foreground: #ddd2bd;
+    --muted: #2c2823;
+    --muted-foreground: #a39885;
+    --accent: #2c2823;
+    --accent-foreground: #ddd2bd;
+    --destructive: #e35d4f;
+    --destructive-foreground: #221f1a;
+    --border: #38322b;
+    --input: #38322b;
+    --ring: #d9cfbc;
+}
+
+@layer base {
+  * { border-color: var(--border); }
+  body { background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+  [dir="rtl"] body, [dir="rtl"] { font-family: 'IBM Plex Sans Arabic', 'Inter', ui-sans-serif, system-ui, sans-serif; }
+}
