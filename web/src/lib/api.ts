@@ -1,6 +1,28 @@
-import { mockRequest } from './mockServer';
-// Demo mode: no network backend. Every call is answered in the browser (see mockServer.ts).
-const req = (path: string, opts: RequestInit = {}) => mockRequest(path, opts);
+const BASE = (import.meta.env.VITE_API_URL as string | undefined) || 'http://localhost:8787';
+const ASSET = import.meta.env.BASE_URL as string;
+function workspace() {
+  let id = localStorage.getItem('shop_workspace');
+  if (!id) { id = crypto.randomUUID(); localStorage.setItem('shop_workspace', id); }
+  return id;
+}
+const fixImages = (v: any): any => {
+  if (Array.isArray(v)) return v.map(fixImages);
+  if (v && typeof v === 'object') { const o: any = {}; for (const k of Object.keys(v)) o[k] = k === 'image' && typeof v[k] === 'string' && v[k].startsWith('/') ? ASSET + v[k].slice(1) : fixImages(v[k]); return o; }
+  return v;
+};
+const req = async (path: string, opts: RequestInit = {}) => {
+  const token = localStorage.getItem('admin_token');
+  let r: Response;
+  try {
+    r = await fetch(BASE + '/api' + path, { ...opts, headers: { 'content-type': 'application/json', 'x-workspace': workspace(), ...(token ? { authorization: 'Bearer ' + token } : {}) } });
+  } catch { const e: any = new Error('network'); e.status = 0; e.data = { error: 'network' }; throw e; }
+  const data = await r.json().catch(() => null);
+  if (!r.ok) {
+    if (r.status === 401 && path.startsWith('/admin/') && path !== '/admin/login') { localStorage.removeItem('admin_token'); location.href = ASSET + '#/admin'; }
+    const e: any = new Error(data?.error || `HTTP ${r.status}`); e.data = data; e.status = r.status; throw e;
+  }
+  return fixImages(data);
+};
 export const api = {
   products: (params: Record<string, string> = {}) => req('/products?' + new URLSearchParams(params)),
   product: (slug: string) => req('/products/' + slug),

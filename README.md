@@ -1,33 +1,12 @@
-# nour-store-sample
+# nour-store-sample (sample project)
 
-SAMPLE / DEMO e-commerce storefront (EN/AR, RTL, light/dark). All data is fictional. Not a real shop.
+A sample e-commerce store by Ahmed Hussien (Cairo). All data is fictional demo data. Not a real shop, nothing is for sale, test-mode checkout only.
 
-This is a static, browser-only build. There is no server and no database.
+- `web/`: React + Vite + TypeScript + Tailwind + shadcn/ui-style components, English and Arabic (RTL), light and dark. Deployed on GitHub Pages.
+- `api/`: Hono on Cloudflare Workers with Neon Postgres: catalog and search, coupons, checkout with stock check (test card 4242 4242 4242 4242, 4000 0000 0000 0002 simulates a decline), order tracking, and an admin area (orders, products, coupons, stats).
 
-## Run
+Each browser gets its own private demo workspace, seeded on first visit. Admin login is on the Admin page: admin@nour.demo / demo1234.
 
-```
-npm install
-npm run dev        # http://localhost:5173/nour-store-sample/
-npm run build      # static output in dist/
-```
+Live: https://ahmed-hussien-samples.github.io/nour-store-sample/
 
-Vite base: `/nour-store-sample/`. Routing is hash-based (`#/shop`), so it works on GitHub Pages with no 404 fallback.
-Deploy: publish `dist/` (a GitHub Pages workflow is in `.github/workflows/deploy.yml`).
-
-## Demo mode: what works and what does not
-
-Works (all inside your browser, saved in localStorage): catalog, search, filters, sorting, product pages, cart, coupons, checkout with a fake test card (4242 4242 4242 4242 succeeds, 4000 0000 0000 0002 simulates a decline), order confirmation, order tracking by number and email, demo admin (products, orders, coupons CRUD).
-
-Not functional: real payments, real orders or deliveries, emails or SMS, accounts, a shared database (each visitor sees only their own changes; clear site data to reset), real admin security.
-
-Demo admin login (fake, shown on the login page): admin@nour.demo / demo1234
-
-## Pages (hash routes)
-
-/ , /shop , /product/:slug , /cart , /checkout , /confirm/:id , /track , /credits , /admin , /admin/dashboard , /admin/products , /admin/orders , /admin/coupons
-
-## Data and images
-
-Seed data: `src/data/seed.json` (fictional products, customers and orders). Browser backend: `src/lib/mockServer.ts`.
-Photos are openly licensed and credited on the /credits page (`public/credits.json`). Brand wordmark tiles are original artwork. No identifiable people.
+Run: `cd web && npm i && VITE_API_URL=<api url> npm run dev`. API secrets: DATABASE_URL, ADMIN_KEY, SESSION_SECRET.
