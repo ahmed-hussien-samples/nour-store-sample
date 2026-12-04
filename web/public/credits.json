@@ -7,13 +7,6 @@
     "license": "BY 2.0"
   },
   {
-    "file": "images/products/clay-mask.jpg",
-    "title": "Nour wordmark tile (original artwork, no third-party content)",
-    "author": "Sample project",
-    "source": "",
-    "license": "Original, no attribution required"
-  },
-  {
     "file": "images/products/honey-mask.jpg",
     "title": "Honey jar",
     "author": "Unhindered by Talent",
@@ -63,16 +56,9 @@
     "license": "BY 2.0"
   },
   {
-    "file": "images/products/vitamin-c-serum.jpg",
-    "title": "Nour wordmark tile (original artwork, no third-party content)",
-    "author": "Sample project",
-    "source": "",
-    "license": "Original, no attribution required"
-  },
-  {
     "file": "images/products/gel-moisturizer.jpg",
     "title": "Aloe plant",
-    "author": "BRFKlätterträdet",
+    "author": "BRFKl\u00e4ttertr\u00e4det",
     "source": "https://www.flickr.com/photos/94999420@N06/8737144945",
     "license": "BY-SA 2.0"
   },
@@ -82,5 +68,21 @@
     "author": "Sample project",
     "source": "",
     "license": "Original, no attribution required"
+  },
+  {
+    "file": "images/products/vitamin-c-serum.jpg",
+    "title": "Dropper bottle, blank retro label",
+    "creator": "Unknown",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://www.rawpixel.com/image/11515770/dropper-bottle-blank-retro-label"
+  },
+  {
+    "file": "images/products/clay-mask.jpg",
+    "title": "Lush Colour Supplement",
+    "creator": "Mervi Emilia",
+    "license": "BY",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://www.flickr.com/photos/14394039@N00/6946377061"
   }
 ]

@@ -10,3 +10,7 @@ Each browser gets its own private demo workspace, seeded on first visit. Admin l
 Live: https://ahmed-hussien-samples.github.io/nour-store-sample/
 
 Run: `cd web && npm i && VITE_API_URL=<api url> npm run dev`. API secrets: DATABASE_URL, ADMIN_KEY, SESSION_SECRET.
+
+- vitamin-c-serum: "Dropper bottle, blank retro label" by Unknown, CC0, https://www.rawpixel.com/image/11515770/dropper-bottle-blank-retro-label
+
+- clay-mask: "Lush Colour Supplement" by Mervi Emilia, BY, https://www.flickr.com/photos/14394039@N00/6946377061

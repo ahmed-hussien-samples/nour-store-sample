@@ -20,7 +20,7 @@ export function ProductCard({ p }: { p: any }) {
         {p.stock <= 0 && <span className="absolute inset-0 bg-background/60 flex items-center justify-center font-semibold">{t('product.out_of_stock')}</span>}
       </Link>
       <div className="p-4 flex flex-col gap-1.5 flex-1 text-center items-center">
-        <Link to={'/product/' + p.slug} className="font-heading text-xl font-semibold leading-snug hover:text-primary line-clamp-1">{p[`name_${lang}`]}</Link>
+        <Link to={'/product/' + p.slug} className="font-heading text-xl font-semibold leading-snug hover:text-primary line-clamp-2">{p[`name_${lang}`]}</Link>
         <div className="flex items-center gap-1 text-xs text-muted-foreground">
           <Star className="h-3.5 w-3.5 fill-primary text-primary" /> {p.rating} · {t('product.reviews', { count: p.reviews })}
         </div>
