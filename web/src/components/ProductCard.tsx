@@ -16,7 +16,7 @@ export function ProductCard({ p }: { p: any }) {
     <Card className="overflow-hidden group flex flex-col">
       <Link to={'/product/' + p.slug} className="block relative aspect-square overflow-hidden bg-muted m-3 mb-0 rounded-[9999px_9999px_0.75rem_0.75rem]">
         <img src={p.image} alt={p[`name_${lang}`]} loading="lazy" className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
-        {p.compare_at && <Badge className="absolute top-2 start-2 bg-destructive text-destructive-foreground">-{Math.round((1 - p.price / p.compare_at) * 100)}%</Badge>}
+        {p.compare_at && <Badge dir="ltr" className="absolute top-4 start-4 bg-destructive text-destructive-foreground">-{Math.round((1 - p.price / p.compare_at) * 100)}%</Badge>}
         {p.stock <= 0 && <span className="absolute inset-0 bg-background/60 flex items-center justify-center font-semibold">{t('product.out_of_stock')}</span>}
       </Link>
       <div className="p-4 flex flex-col gap-1.5 flex-1 text-center items-center">
