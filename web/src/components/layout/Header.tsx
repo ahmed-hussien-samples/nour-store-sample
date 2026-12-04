@@ -17,10 +17,10 @@ export function Header() {
   const toggleTheme = () => { const d = !document.documentElement.classList.contains('dark'); document.documentElement.classList.toggle('dark', d); localStorage.setItem('theme', d ? 'dark' : 'light'); };
   const links = (
     <>
-      <Link to="/" className="hover:text-primary transition-colors">{t('nav.home')}</Link>
-      <Link to="/shop" className="hover:text-primary transition-colors">{t('nav.shop')}</Link>
-      <Link to="/track" className="hover:text-primary transition-colors">{t('nav.track')}</Link>
-      <Link to="/admin" className="hover:text-primary transition-colors">{t('nav.admin')}</Link>
+      <Link to="/" className="px-4 py-1.5 rounded-full hover:bg-background transition-colors">{t('nav.home')}</Link>
+      <Link to="/shop" className="px-4 py-1.5 rounded-full hover:bg-background transition-colors">{t('nav.shop')}</Link>
+      <Link to="/track" className="px-4 py-1.5 rounded-full hover:bg-background transition-colors">{t('nav.track')}</Link>
+      <Link to="/admin" className="px-4 py-1.5 rounded-full hover:bg-background transition-colors">{t('nav.admin')}</Link>
     </>
   );
   return (
@@ -34,9 +34,9 @@ export function Header() {
         </Sheet>
         <Link to="/" className="flex items-center gap-2 text-primary">
           <Logo size={30} />
-          <span className="font-bold text-lg text-foreground">{store.name[i18n.language === 'ar' ? 'ar' : 'en']}</span>
+          <span className="font-heading font-bold text-2xl text-foreground">{store.name[i18n.language === 'ar' ? 'ar' : 'en']}</span>
         </Link>
-        <nav className="hidden md:flex items-center gap-5 text-sm font-medium ms-6">{links}</nav>
+        <nav className="hidden md:flex items-center gap-1 text-sm font-medium ms-6 rounded-full bg-secondary p-1">{links}</nav>
         <form className="ms-auto hidden sm:block" onSubmit={(e) => { e.preventDefault(); nav('/shop?q=' + encodeURIComponent(q)); }}>
           <div className="relative">
             <Search className="h-4 w-4 absolute start-2.5 top-1/2 -translate-y-1/2 text-muted-foreground" />

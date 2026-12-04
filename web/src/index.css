@@ -6,7 +6,7 @@
 
 @theme inline {
     --font-sans: 'Inter', 'IBM Plex Sans Arabic', ui-sans-serif, system-ui, sans-serif;
-    --font-heading: var(--font-sans);
+    --font-heading: 'Cormorant Garamond', 'IBM Plex Sans Arabic', Georgia, serif;
     --color-background: var(--background);
     --color-foreground: var(--foreground);
     --color-card: var(--card);
@@ -34,26 +34,26 @@
 
 /* Nour palette: warm cream / deep forest, sage green accents. Solid colours only. */
 :root {
-    --radius: 0.625rem;
-    --background: #f7f5f1;
-    --foreground: #1c1a17;
-    --card: #ffffff;
+    --radius: 1rem;
+    --background: #eef1e8;
+    --foreground: #1e2a21;
+    --card: #f8faf4;
     --card-foreground: #1c1a17;
     --popover: #ffffff;
     --popover-foreground: #1c1a17;
-    --primary: #2a2724;
+    --primary: #37523e;
     --primary-foreground: #f5f2ec;
-    --secondary: #e9e2d6;
-    --secondary-foreground: #4a3f2c;
-    --muted: #e9e2d6;
+    --secondary: #dde5d0;
+    --secondary-foreground: #2d4234;
+    --muted: #dde5d0;
     --muted-foreground: #6d655a;
-    --accent: #e9e2d6;
-    --accent-foreground: #4a3f2c;
+    --accent: #dde5d0;
+    --accent-foreground: #2d4234;
     --destructive: #b42318;
     --destructive-foreground: #f5f2ec;
-    --border: #ddd4c4;
-    --input: #ddd4c4;
-    --ring: #2a2724;
+    --border: #c9d4bb;
+    --input: #c9d4bb;
+    --ring: #37523e;
 }
 .dark {
     --background: #161412;
@@ -82,3 +82,6 @@
   body { background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
   [dir="rtl"] body, [dir="rtl"] { font-family: 'IBM Plex Sans Arabic', 'Inter', ui-sans-serif, system-ui, sans-serif; }
 }
+
+h1,h2,h3 { font-family: var(--font-heading); font-weight: 600; }
+.arch { border-radius: 9999px 9999px 0.75rem 0.75rem; }
