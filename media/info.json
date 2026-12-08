@@ -1,0 +1,29 @@
+{
+  "title_en": "Nour Store",
+  "title_ar": "متجر نور",
+  "summary_en": "Skincare store with catalogue search, coupons, stock-checked checkout, order tracking and an admin area, backed by a real API.",
+  "summary_ar": "متجر عناية بالبشرة ببحث في الكتالوج وكوبونات ودفع بيتحقق من المخزون وتتبع طلبات ولوحة إدارة، على API حقيقي.",
+  "technologies": [
+    "React 19",
+    "TypeScript",
+    "Vite 8",
+    "Tailwind CSS 4",
+    "shadcn/ui",
+    "Base UI",
+    "React Router 7",
+    "i18next",
+    "Zustand",
+    "Sonner",
+    "lucide-react",
+    "Hono on Cloudflare Workers",
+    "Neon Postgres",
+    "Zod",
+    "Wrangler"
+  ],
+  "live_url": "https://ahmed-hussien-samples.github.io/nour-store-sample/",
+  "cover": "media/cover.jpg",
+  "date": "2026-12",
+  "description_en": "A skincare store build: a catalogue with search, product pages with ingredient lists, cart, coupons, a checkout that checks stock, order tracking, and an admin area for orders, products, coupons and stats. The storefront is React 19 and Vite with Tailwind 4 and shadcn/ui components; the API is Hono on Cloudflare Workers with Neon Postgres. Each browser gets its own seeded workspace and checkout runs in test mode. English and Arabic with right-to-left support and light and dark themes. Formulas and data are fictional.",
+  "description_ar": "بناء متجر عناية بالبشرة: كتالوج ببحث وصفحات منتجات بقوائم مكونات وسلة وكوبونات ودفع بيتحقق من المخزون وتتبع طلبات ولوحة إدارة للطلبات والمنتجات والكوبونات والإحصاءات. الواجهة React 19 و Vite مع Tailwind 4 ومكونات shadcn/ui، والـ API بـ Hono على Cloudflare Workers مع Neon Postgres. كل متصفح بياخد مساحة خاصة متعبّاة، والدفع في وضع تجريبي. إنجليزي وعربي بدعم الاتجاه من اليمين للشمال ووضع فاتح وغامق. التركيبات والبيانات خيالية.",
+  "repository": "https://github.com/ahmed-hussien-samples/nour-store-sample"
+}
